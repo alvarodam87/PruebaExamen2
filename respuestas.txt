@@ -1,0 +1,3 @@
+a) Es notación de diagramas de clases (UML): el símbolo - delante de un atributo indica que es private (privado); el + delante de un método indica que es public (público).
+b) El tipo de dato es booleano (bool). Puede tener dos valores: true (verdadero) o false (falso).
+c) ToString() devuelve una representación en cadena del objeto. La implementación por defecto suele devolver el nombre del tipo; normalmente se sobrescribe para retornar una descripción útil (propiedades relevantes) usada al imprimir, concatenar o registrar el objeto.

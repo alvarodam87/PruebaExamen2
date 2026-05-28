@@ -1,1 +1,6 @@
-<Solution />
+<Solution>
+  <Folder Name="/Elementos de la solución/">
+    <File Path="Libro.cs" />
+    <File Path="respuestas.txt" />
+  </Folder>
+</Solution>
